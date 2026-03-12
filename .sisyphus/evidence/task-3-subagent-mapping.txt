@@ -1,0 +1,1 @@
+PASS: Technique mapping mentions subagent delegation and/or delegation

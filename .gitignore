@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+# Generated interview outputs
+agent-contract.json
+agent-contract.reference-overrides.json

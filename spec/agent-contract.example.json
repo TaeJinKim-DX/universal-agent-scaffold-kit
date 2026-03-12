@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "profile": "planner_executor",
+  "providers": {
+    "orchestrator": {
+      "name": "reference-orchestrator",
+      "version": "0.1.0",
+      "modes": ["sync"]
+    },
+    "llm": {
+      "name": "mock",
+      "version": "0.1.0",
+      "modes": ["sync"]
+    },
+    "tools": {
+      "name": "inprocess",
+      "version": "0.1.0",
+      "modes": ["sync"]
+    },
+    "memory": {
+      "name": "noop",
+      "version": "0.1.0",
+      "modes": ["sync"]
+    }
+  },
+  "capabilities": {
+    "adapters": {
+      "cli": true,
+      "http": false
+    },
+    "verification": {
+      "mock_required": true
+    }
+  }
+}

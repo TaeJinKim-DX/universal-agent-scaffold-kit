@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "description": "Manifest contract for a generated universal agent scaffold.",
+  "properties": {
+    "version": {"type": "string", "description": "Manifest schema version."},
+    "profile": {
+      "type": "string",
+      "description": "Execution topology (for example: single, planner_executor, team_subagents)."
+    },
+    "providers": {
+      "type": "object",
+      "description": "Provider selections for orchestrator, llm, tools, and optional memory.",
+      "properties": {
+        "orchestrator": {
+          "type": "object",
+          "description": "Selected orchestrator provider metadata.",
+          "properties": {
+            "name": {"type": "string"},
+            "version": {"type": "string"},
+            "modes": {"type": "array"}
+          },
+          "required": ["name", "version", "modes"],
+          "additionalProperties": false
+        },
+        "llm": {
+          "type": "object",
+          "description": "Selected LLM provider metadata.",
+          "properties": {
+            "name": {"type": "string"},
+            "version": {"type": "string"},
+            "modes": {"type": "array"}
+          },
+          "required": ["name", "version", "modes"],
+          "additionalProperties": false
+        },
+        "tools": {
+          "type": "object",
+          "description": "Selected tool runner provider metadata.",
+          "properties": {
+            "name": {"type": "string"},
+            "version": {"type": "string"},
+            "modes": {"type": "array"}
+          },
+          "required": ["name", "version", "modes"],
+          "additionalProperties": false
+        },
+        "memory": {
+          "type": "object",
+          "description": "Optional memory provider metadata.",
+          "properties": {
+            "name": {"type": "string"},
+            "version": {"type": "string"},
+            "modes": {"type": "array"}
+          },
+          "required": ["name", "version", "modes"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["orchestrator", "llm", "tools"],
+      "additionalProperties": false
+    },
+    "capabilities": {
+      "type": "object",
+      "description": "Transport-agnostic runtime capability flags.",
+      "properties": {
+        "adapters": {
+          "type": "object",
+          "description": "Adapter availability flags.",
+          "properties": {
+            "cli": {"type": "boolean"},
+            "http": {"type": "boolean"}
+          },
+          "additionalProperties": false
+        },
+        "verification": {
+          "type": "object",
+          "description": "Verification requirements for deterministic/offline checks.",
+          "properties": {
+            "mock_required": {"type": "boolean"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["version", "profile", "providers"],
+  "additionalProperties": false
+}
