@@ -4,6 +4,3 @@ __pycache__/
 # Generated interview outputs
 agent-contract.json
 agent-contract.reference-overrides.json
-
-# Internal local planning artifacts
-.sisyphus/
