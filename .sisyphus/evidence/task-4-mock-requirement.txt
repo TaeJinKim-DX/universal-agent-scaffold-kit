@@ -1,0 +1,1 @@
+PASS: mock provider requirement present (LLM_PROVIDER=mock)

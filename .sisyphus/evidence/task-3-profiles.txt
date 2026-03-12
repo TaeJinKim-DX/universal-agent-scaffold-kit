@@ -1,0 +1,1 @@
+PASS: Profiles section includes single/planner_executor/team_subagents
