@@ -1,7 +1,0 @@
-DOC01 - Require H2 boundaries in PRD/scaffold: '## UNIVERSAL REQUIREMENTS' and '## REFERENCE IMPLEMENTATION'.
-DOC02 - Extract UNIVERSAL/REFERENCE sections by H2 heading boundaries.
-PRD01 - PRD UNIVERSAL contains required tokens (Core Invariants, Providers/provider, Profiles, Deterministic Verification, LLM_PROVIDER=mock).
-SCAF01 - Scaffold UNIVERSAL contains required tokens (Core Invariants, Providers, Profiles, capabilities, LLM_PROVIDER=mock).
-DOC03 - Disallow mandatory framework phrasing: vendor/library names (LangGraph/LangChain/LiteLLM, etc.) must not appear in UNIVERSAL sections.
-DOC04 - Banned domain leakage patterns do not appear in UNIVERSAL sections.
-SPEC01 - Validate spec/agent-contract.example.json against spec/agent-contract.manifest.schema.json (subset: type/properties/required/additionalProperties).
